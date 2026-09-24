@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
+  <defs>
+    <linearGradient id="gallery_1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="320" fill="url(#gallery_1)"/>
+  <text x="50%" y="50%" font-family="Poppins, Arial, sans-serif" font-size="28.799999999999997" fill="#ffffff" fill-opacity="0.9" text-anchor="middle" dominant-baseline="middle" font-weight="600">Workspace</text>
+</svg>
